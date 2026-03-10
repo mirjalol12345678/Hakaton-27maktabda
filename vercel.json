@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/api/?$",
+      "dest": "/api/entry"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/entry?__path=/$1"
+    },
+    {
+      "src": "/_shared/hakaton-state",
+      "dest": "https://jsonblob.com/api/jsonBlob/019cd3ad-fcce-78ff-83a4-742364554732"
+    },
+    {
+      "src": "/.*",
+      "dest": "/index.html"
+    }
+  ]
+}
